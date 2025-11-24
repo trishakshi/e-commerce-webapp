@@ -1,0 +1,9 @@
+.breadcrumbsContainer {
+    flex: 1
+}
+
+.admin, .pageName {
+    font-size: 14px;
+    font-weight: 500;
+}
+

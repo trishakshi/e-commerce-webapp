@@ -1,0 +1,10 @@
+a {
+    text-decoration: unset;
+    color: #869AFF;
+}
+
+a:hover,
+a:active,
+a.active {
+    color: #5C83FF;
+}

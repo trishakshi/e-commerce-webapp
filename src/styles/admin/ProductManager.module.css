@@ -1,0 +1,15 @@
+.mainBox {
+    margin: 64px 64px auto 48px;
+    border-radius: 8px;
+}
+
+.actions {
+    padding: 24px 48px;
+    gap: 16px;
+}
+
+.boxTitle {
+    flex: 1;
+    font-size: 18px !important;
+    font-weight: 500 !important;
+}

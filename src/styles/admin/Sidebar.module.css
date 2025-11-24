@@ -1,0 +1,27 @@
+.logoContainer {
+    gap: 12px;
+    margin: 21px 0 48px;
+}
+
+.logoText {
+    font-size: 20px !important;
+    font-weight: 800 !important;
+}
+
+.list {
+    padding: 0 !important;
+    margin: 0 28px 46px 20px !important;
+}
+
+.listItem:not(:last-child) {
+    margin-bottom: 16px !important;
+}
+
+.listItemButton {
+    padding: 8.5px 24px !important;
+}
+
+.listItemText {
+    font-size: 14px;
+    font-weight: 500;
+}
